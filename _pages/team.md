@@ -667,10 +667,14 @@ We are truly blessed and proud to work with an exceptional group of researchers 
   </div>
 
   <div class="uxlab-student-card">
-    <div class="uxlab-student-photo">
-      <img src="{{ '/images/lab/people/yuxuan-weng.jpg' | relative_url }}" alt="Yuxuan Weng">
+    <a href="https://yuxuanweng.github.io/" target="_blank" rel="noopener noreferrer">
+      <div class="uxlab-student-photo">
+        <img src="{{ '/images/lab/people/yuxuan-weng.jpg' | relative_url }}" alt="Yuxuan Weng">
+      </div>
+    </a>
+    <div class="uxlab-student-name">
+      <a href="https://yuxuanweng.github.io/" target="_blank" rel="noopener noreferrer">Yuxuan Weng</a>
     </div>
-    <div class="uxlab-student-name">Yuxuan Weng</div>
     <p class="uxlab-student-info">
       Ph.D. Student<br>
       M.S. from HKUST<br>
