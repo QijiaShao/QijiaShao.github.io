@@ -125,12 +125,12 @@ $publication-title: #222 !default;
 }
 
 .publication-venue {
-  color: $publication-title;
+  color: #6b6b6b;
   font-weight: 600;
 }
 
 .publication-year {
-  color: #6b6b6b;
+  color: $publication-title;
   font-weight: 600;
 }
 
@@ -237,7 +237,7 @@ $publication-title: #222 !default;
   border-radius: 3px;
   color: #9c4100;
   background: rgba(245, 102, 0, 0.09);
-  font-size: 0.78rem;
+  font-size: 1rem;
   font-weight: 650;
   line-height: 1.35;
 }
