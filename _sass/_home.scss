@@ -245,3 +245,76 @@
   max-width: 100%;
   height: auto;
 }
+
+/* =========================================
+   Research section
+   ========================================= */
+
+.home-research .research-path {
+  margin: 1.25rem 0;
+}
+
+.home-research .research-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0.75rem;
+  padding-left: 1.5rem;
+}
+
+/* Vertical spacing between research directions */
+
+.home-research .research-step:not(:last-child) {
+  padding-bottom: 1rem;
+}
+
+/* Connecting gold line */
+
+.home-research .research-step:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 0.375rem;
+  top: 0.75rem;
+  bottom: -0.75rem;
+  width: 1px;
+  background: var(--home-accent);
+  opacity: 0.35;
+}
+
+/* Research titles and descriptions */
+
+.page__content .home-page .home-research .research-step h3,
+.page__content .home-page .home-research .research-step p {
+  margin: 0;
+  padding: 0;
+  font-size: 0.96rem;
+  line-height: 1.5rem;
+}
+
+.home-research .research-step h3 {
+  color: #202124;
+  font-weight: 700;
+}
+
+/* Gold dots */
+
+.home-research .research-step h3::before {
+  content: "";
+  position: absolute;
+  top: 0.75rem;
+  left: 0.375rem;
+  transform: translate(-50%, -50%);
+  width: 0.56rem;
+  height: 0.56rem;
+  border-radius: 50%;
+  background: var(--home-accent);
+}
+
+/* Mobile layout */
+
+@media (max-width: 640px) {
+  .home-research .research-step {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+}

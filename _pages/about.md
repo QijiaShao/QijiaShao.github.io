@@ -71,7 +71,56 @@ redirect_from:
     </a>
   </aside>
 
-  <section class="home-section" aria-labelledby="home-research-title">
+  <section class="home-section home-research" aria-labelledby="home-research-title">
+    <h2 id="home-research-title">Research</h2>
+
+    <p>
+      At Ubiquitous X Lab, we envision a future where computing systems
+      <strong>understand and support people</strong> naturally, continuously,
+      and unobtrusively in everyday life.
+    </p>
+
+    <div class="research-path">
+
+      <div class="research-step">
+        <h3>Sense</h3>
+        <p>
+          We develop sensing technologies that reveal previously inaccessible
+          aspects of human behavior and physiology.
+        </p>
+      </div>
+
+      <div class="research-step">
+        <h3>Reason</h3>
+        <p>
+          We build AI systems that can reliably infer human states from
+          incomplete or uncertain observations.
+        </p>
+      </div>
+
+      <div class="research-step">
+        <h3>Support</h3>
+        <p>
+          We explore how systems can offer timely, personalized support
+          and learn from the effects of their own actions.
+        </p>
+      </div>
+
+    </div>
+
+    <p>
+      We study real-world challenges in healthcare, education, and human–AI
+      interaction to uncover principles of human-centered computing that
+      apply across settings.
+    </p>
+
+    <nav class="home-links" aria-label="Explore our research">
+      <a href="{{ '/team/' | relative_url }}">Ubiquitous X Lab <span aria-hidden="true">&rarr;</span></a>
+      <a href="{{ '/publications/' | relative_url }}">Selected publications <span aria-hidden="true">&rarr;</span></a>
+    </nav>
+  </section>
+  
+  <!-- <section class="home-section" aria-labelledby="home-research-title">
     <h2 id="home-research-title">Research</h2>
     <p>
     At Ubiquitous X Lab, we create
@@ -103,7 +152,7 @@ redirect_from:
       <a href="{{ '/team/' | relative_url }}">Ubiquitous X Lab <span aria-hidden="true">&rarr;</span></a>
       <a href="{{ '/publications/' | relative_url }}">Selected publications <span aria-hidden="true">&rarr;</span></a>
     </nav>
-  </section>
+  </section> -->
 
 
   {% assign home_news = site.data.home_news %}
