@@ -60,16 +60,16 @@ redirect_from:
 </p>
 
 
-
   <aside class="home-callout" aria-labelledby="home-openings-title">
     <div class="home-callout-header">
-      <h2 id="home-openings-title">Join our group</h2>
-      <a class="home-cta" href="{{ '/student/' | relative_url }}">
-        Explore opportunities <span aria-hidden="true">&rarr;</span>
-      </a>
+      <h2 id="home-openings-title">
+        <a href="{{ '/student/' | relative_url }}">
+          Join our group <span aria-hidden="true">&rarr;</span>
+        </a>
+      </h2>
     </div>
     <p>
-      We have openings for postdoctoral researchers, Ph.D. students, and visiting students.
+      We welcome applications from prospective postdocs, Ph.D. students, and visiting students.
     </p>
   </aside>
 
