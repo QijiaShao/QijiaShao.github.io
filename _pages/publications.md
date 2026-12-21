@@ -18,7 +18,9 @@ classes: wide
 </p>
 
 {% assign papers = "
+inrecap2026,
 swimhr2026,
+vcr2026,
 careassist2026,
 pretap2026,
 codesensei2026,

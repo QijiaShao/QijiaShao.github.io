@@ -1,3 +1,10 @@
+
+vcr:
+  img: /images/publications/vcr.png
+
+inrecap:
+  img: /images/publications/inrecap.png
+  
 swimhr:
   img: /images/publications/swimhr.png
 
