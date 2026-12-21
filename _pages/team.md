@@ -699,10 +699,14 @@ We are truly blessed and proud to work with an exceptional group of researchers 
   </div>
 
   <div class="uxlab-student-card">
-    <div class="uxlab-student-photo">
-      <img src="{{ '/images/lab/people/junxiao-chen.jpg' | relative_url }}" alt="Junxiao Chen">
+    <a href="http://www.junxiaoc.top/" target="_blank" rel="noopener noreferrer">
+      <div class="uxlab-student-photo">
+        <img src="{{ '/images/lab/people/junxiao-chen.jpg' | relative_url }}" alt="Junxiao Chen">
+      </div>
+    </a>
+    <div class="uxlab-student-name">
+      <a href="http://www.junxiaoc.top/" target="_blank" rel="noopener noreferrer">Junxiao Chen</a>
     </div>
-    <div class="uxlab-student-name">Junxiao Chen</div>
     <p class="uxlab-student-info">
       Ph.D. Student<br>
       B.S. from Tsinghua University<br>
