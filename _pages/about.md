@@ -61,16 +61,6 @@ redirect_from:
 
 
 
-  <aside class="home-callout" aria-labelledby="home-openings-title">
-    <h2 id="home-openings-title">Join our group</h2>
-    <p>
-      We have openings for postdoctoral researchers, Ph.D. students, and visiting students. 
-    </p>
-    <a class="home-cta" href="{{ '/student/' | relative_url }}">
-      Explore opportunities <span aria-hidden="true">&rarr;</span>
-    </a>
-  </aside>
-
   <section class="home-section home-research" aria-labelledby="home-research-title">
     <h2 id="home-research-title">Research</h2>
 
@@ -154,6 +144,16 @@ redirect_from:
     </nav>
   </section> -->
 
+  <aside class="home-callout" aria-labelledby="home-openings-title">
+    <h2 id="home-openings-title">Join our group</h2>
+    <p>
+      We have openings for postdoctoral researchers, Ph.D. students, and visiting students. 
+    </p>
+    <a class="home-cta" href="{{ '/student/' | relative_url }}">
+      Explore opportunities <span aria-hidden="true">&rarr;</span>
+    </a>
+  </aside>
+  
 
   {% assign home_news = site.data.home_news %}
   {% assign news_limit = page.home_news_limit | default: 5 %}
