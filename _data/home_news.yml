@@ -2,6 +2,12 @@
 # Remaining items are available under the native "Earlier news" disclosure.
 # Dates are month/year, preserved from the original homepage.
 
+
+
+- date: "12/2026"
+  text: >-
+    Thrilled to officially receive the **Hong Kong RGC Early Career Award** [2026!]().  Excited for what’s ahead!
+
 - date: "11/2026"
   text: >-
     Gave a guest lecture titled **Opening the Channel, Closing the Loop: AI-Mediated Sensing and Intervention for Health and Wellbeing** at Columbia University. Thank [Prof. Xia Zhou](https://www.cs.columbia.edu/~xia/) for the invitation!
@@ -26,11 +32,8 @@
 
 - date: "09/2026"
   text: >-
-    Our paper **"VCR: Learning Valid Contextual Representation for Incomplete Wearable Signals"** has been accepted by [NeurIPS 2026](https://neurips.cc/). Congrats to Yuxuan! More details to come!
+    Our paper **"VCR: Learning Valid Contextual Representation for Incomplete Wearable Signals"** has been accepted by [NeurIPS 2026](https://neurips.cc/). Congrats to Yuxuan! Please check the [paper](https://arxiv.org/pdf/2605.18837) and [code](https://github.com/yuxuanweng/VCR)!
 
-- date: "07/2026"
-  text: >-
-    Thrilled to receive the **Hong Kong RGC Early Career Award** [2026!](https://awards.ugc.edu.hk/award/early-career-award)  Excited for what’s ahead!
 
 - date: "07/2026"
   text: >-
