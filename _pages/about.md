@@ -85,7 +85,7 @@ redirect_from:
       <div class="research-step">
         <h3>Sense</h3>
         <p>
-          We develop sensing technologies that reveal previously inaccessible
+          We create novel sensing technologies that reveal previously inaccessible
           aspects of human behavior and physiology.
         </p>
       </div>
@@ -119,7 +119,7 @@ redirect_from:
       <a href="{{ '/publications/' | relative_url }}">Selected publications <span aria-hidden="true">&rarr;</span></a>
     </nav>
   </section>
-  
+
   <!-- <section class="home-section" aria-labelledby="home-research-title">
     <h2 id="home-research-title">Research</h2>
     <p>

@@ -3,10 +3,21 @@
 # Dates are month/year, preserved from the original homepage.
 
 
+- date: "12/2026"
+  text: >-
+    Our paper **"What to Keep, What to Replace: Cross-Modal Dependency-Aware Augmentation for Wearable Contrastive Learning"** is accepted to [ICLR 2027](https://openreview.net/forum?id=BWIuBZ3JpX), an augmentation framework for Multimodal Wearable Contrastive Learning. Congrats to Yuxuan!
+    Conventional data augmentation often modifies each sensor independently, potentially disrupting meaningful relationships between physiological and behavioral signals. ReWeave learns what information to preserve from each sensor and what to replace using synchronized signals from other modalities, generating more diverse yet semantically meaningful training data.
+    Check out the [paper](https://openreview.net/forum?id=BWIuBZ3JpX)!
 
 - date: "12/2026"
   text: >-
-    Thrilled to officially receive the **Hong Kong RGC Early Career Award** [2026!]().  Excited for what’s ahead!
+    Our paper **"In-RECAP: Supporting CIB-Grounded Assessment of Parent Sensitivity and Child Withdrawal in Parent-Mediated Autism Interventions"** has been published in [IMWUT/UbiComp](https://dl.acm.org/doi/10.1145/3857979)! Congrats to Yujing!
+    In-RECAP combines multimodal sensing and AI to support experts in assessing parent-child interactions during autism interventions. By analyzing behavioral and physiological signals, it provides fine-grained, CIB-grounded assessments of parent sensitivity and child withdrawal, helping make interaction assessment more scalable and consistent while keeping expert judgment at the center.
+    Check out the [paper](https://dl.acm.org/doi/10.1145/3857979) and [demo video](https://www.youtube.com/watch?v=9mVwOK10HmQ)!
+
+- date: "12/2026"
+  text: >-
+    Thrilled to officially receive the **Hong Kong RGC Early Career Award** [2026!]()  Excited for what’s ahead!
 
 - date: "11/2026"
   text: >-
