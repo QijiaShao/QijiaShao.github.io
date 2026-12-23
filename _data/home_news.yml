@@ -5,6 +5,10 @@
 
 - date: "12/2026"
   text: >-
+    Thrilled to receive the 【**Hong Kong RGC Early Career Award** 2026!](https://ais.hkust.edu.hk/whats-happening/news/prof-shao-qijia-receives-rgc-early-career-award-202627)  Excited for what’s ahead!
+    
+- date: "12/2026"
+  text: >-
     Our paper **"What to Keep, What to Replace: Cross-Modal Dependency-Aware Augmentation for Wearable Contrastive Learning"** is accepted to [ICLR 2027](https://iclr.cc/), an augmentation framework for Multimodal Wearable Contrastive Learning. Congrats to Yuxuan!
     Please check out the [paper](https://openreview.net/forum?id=BWIuBZ3JpX) for more details! Codes will be coming soon!
   # Conventional data augmentation often modifies each sensor independently, potentially disrupting meaningful relationships between physiological and behavioral signals. ReWeave learns what information to preserve from each sensor and what to replace using synchronized signals from other modalities, generating more diverse yet semantically meaningful training data.
@@ -15,9 +19,6 @@
     Please check out the [paper](https://dl.acm.org/doi/10.1145/3857979) and [intro video](https://www.youtube.com/watch?v=9mVwOK10HmQ) for more details!
   # In-RECAP combines multimodal sensing and AI to support experts in assessing parent-child interactions during autism interventions. By analyzing behavioral and physiological signals, it provides fine-grained, CIB-grounded assessments of parent sensitivity and child withdrawal, helping make interaction assessment more scalable and consistent while keeping expert judgment at the center.
 
-- date: "12/2026"
-  text: >-
-    Thrilled to receive the **Hong Kong RGC Early Career Award** [2026!]()  Excited for what’s ahead!
 
 - date: "11/2026"
   text: >-
